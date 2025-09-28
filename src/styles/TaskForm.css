@@ -1,0 +1,50 @@
+.task-form {
+  display: flex;
+  padding: 16px;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.task-input {
+  flex: 1;
+  padding: 12px 16px;
+  border: 1px solid var(--border-color);
+  border-radius: 4px 0 0 4px;
+  font-size: 16px;
+  outline: none;
+  transition: border-color 0.3s;
+}
+
+.task-input:focus {
+  border-color: var(--primary-color);
+}
+
+.add-button {
+  background-color: var(--primary-color);
+  color: white;
+  border: none;
+  border-radius: 0 4px 4px 0;
+  padding: 0 20px;
+  font-size: 16px;
+  font-weight: 500;
+  transition: background-color 0.3s;
+}
+
+.add-button:hover {
+  background-color: var(--primary-hover);
+}
+
+@media (max-width: 400px) {
+  .task-form {
+    padding: 12px;
+  }
+
+  .task-input {
+    padding: 10px;
+    font-size: 14px;
+  }
+
+  .add-button {
+    padding: 0 15px;
+    font-size: 14px;
+  }
+}

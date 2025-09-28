@@ -1,0 +1,77 @@
+.header {
+  padding: 20px;
+  background-color: var(--primary-color);
+  color: white;
+}
+
+.header h1 {
+  margin-bottom: 16px;
+  font-size: 28px;
+  font-weight: 600;
+  text-align: center;
+}
+
+.task-info {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+
+.task-count {
+  font-size: 14px;
+  opacity: 0.9;
+}
+
+.filter-buttons {
+  display: flex;
+  gap: 8px;
+}
+
+.filter-buttons button {
+  background: none;
+  border: none;
+  color: white;
+  opacity: 0.7;
+  font-size: 14px;
+  padding: 4px 8px;
+  border-radius: 4px;
+  transition: all 0.2s;
+}
+
+.filter-buttons button:hover,
+.clear-completed:hover {
+  opacity: 1;
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+.filter-buttons button.active {
+  opacity: 1;
+  background-color: rgba(255, 255, 255, 0.2);
+  font-weight: 500;
+}
+
+.clear-completed {
+  background: none;
+  border: none;
+  color: white;
+  opacity: 0.7;
+  font-size: 14px;
+  padding: 4px 8px;
+  border-radius: 4px;
+  transition: all 0.2s;
+}
+
+@media (max-width: 450px) {
+  .task-info {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .filter-buttons {
+    width: 100%;
+    justify-content: center;
+    margin: 10px 0;
+  }
+}
